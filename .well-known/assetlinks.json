@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "kr.woong.finetune",
+    "sha256_cert_fingerprints": ["05:0F:E4:A9:D2:4A:67:E1:39:41:F7:80:D1:8F:9E:39:D2:E2:82:99:A1:BE:3E:71:B3:CB:D7:C6:CC:A6:DF:5D"]
+  }
+}]
